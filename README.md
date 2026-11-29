@@ -56,9 +56,7 @@ All stochastic computations (MCMC chains, posterior predictive checks, 5,000-rep
 2. **Bayesian Agreement & Free-List Propensity Audit**: Cross-verifies 4-chain blocked Gibbs (`M1`, max R-hat = `1.0064`) against marginalized Metropolis-within-Gibbs (`r = 0.99997`) and discloses posterior predictive calibration (`M1` mean `423.2` [379, 464] vs. logistic propensity `M4` mean `374.9` [336, 416] vs. observed `364`).
 3. **Extended Ecological & Multivariate Profiling (Modules A–G2)**: Adds Chao2/Mao Tau rarefaction (`94.81%` Chao–Jost coverage), Baselga beta-diversity & PERMANOVA (`R² = 19.09%`, `p = 0.0002`), Dufrêne–Legendre IndVal, multivariable HC3 Poisson GLM (resolving bivariate age confounding: `p = 0.272`), Blüthgen `H2'` / Barber `Q` specialization gradient, clinical fatality profiling (`n = 379` aligned clinical outcome records), Multiple Correspondence Analysis (`71.73%` Greenacre-adjusted inertia), and the 41-species Evidence-Gap Surveillance Quadrant Matrix (`57.42%` of citations in unconfirmed Quadrant II).
 
-## Ethics & Data Privacy Notice
 
-Before pushing participant-level survey rows publicly, verify institutional ethics clearance and participant data-sharing consent. Because small rural localities combined with demographic quasi-identifiers (`Locality`, `Ethnic group`, `Age`, `Gender`, `Education level`) could carry indirect re-identification risk, releasing a de-identified or aggregated species-by-informant matrix publicly (with full raw rows available under controlled access) is recommended unless explicit open-sharing consent was obtained.
 
 ## License
 
