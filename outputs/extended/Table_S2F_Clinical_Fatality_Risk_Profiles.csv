@@ -1,0 +1,27 @@
+Factor,Category,Fatal_n,Total_n,Fatal_pct,Wilson_95_Lo_pct,Wilson_95_Hi_pct,Factor_Cramers_V,Factor_p_exact
+Route of exposure,Dermal,2,21,9.52,2.65,28.91,0.6126,0.0
+Route of exposure,Oral,335,358,93.58,90.54,95.68,0.6126,0.0
+Perceived onset speed,Few hours,134,142,94.37,89.28,97.12,0.1596,0.0076
+Perceived onset speed,Few minutes,180,207,86.96,81.69,90.88,0.1596,0.0076
+Perceived onset speed,≥ 1 day (Days–Week),23,30,76.67,59.07,88.21,0.1596,0.0076
+Perceived toxic dose,High dose,120,128,93.75,88.15,96.8,0.1099,0.03738
+Perceived toxic dose,Low dose,217,251,86.45,81.67,90.14,0.1099,0.03738
+Collection season,Every season,92,123,74.8,66.45,81.64,0.3125,0.0001
+Collection season,Fall,237,248,95.56,92.23,97.51,0.3125,0.0001
+Collection season,Winter,8,8,100.0,67.56,100.0,0.3125,0.0001
+Plant origin,Cultivated,39,41,95.12,83.86,98.65,0.0688,0.28867
+Plant origin,Spontaneous,298,338,88.17,84.29,91.19,0.0688,0.28867
+Alternative field of use,Culinary,3,4,75.0,30.06,95.44,0.0458,0.86311
+Alternative field of use,Nothing,302,339,89.09,85.32,91.98,0.0458,0.86311
+Alternative field of use,Therapeutic,32,36,88.89,74.69,95.59,0.0458,0.86311
+Implicated plant organ,Flower,125,127,98.43,94.44,99.57,0.3101,0.0001
+Implicated plant organ,Fruit,1,1,100.0,20.65,100.0,0.3101,0.0001
+Implicated plant organ,Leaf,77,80,96.25,89.55,98.72,0.3101,0.0001
+Implicated plant organ,Stem,2,2,100.0,34.24,100.0,0.3101,0.0001
+Implicated plant organ,Whole plant,132,169,78.11,71.29,83.68,0.3101,0.0001
+Physiological toxidrome,Digestive,264,268,98.51,96.23,99.42,0.7967,0.0001
+Physiological toxidrome,General,15,15,100.0,79.61,100.0,0.7967,0.0001
+Physiological toxidrome,Hepato-renal,7,7,100.0,64.57,100.0,0.7967,0.0001
+Physiological toxidrome,Neurological,12,44,27.27,16.35,41.85,0.7967,0.0001
+Physiological toxidrome,Reproductive,0,5,0.0,0.0,43.45,0.7967,0.0001
+Physiological toxidrome,Unspecified,39,40,97.5,87.12,99.56,0.7967,0.0001

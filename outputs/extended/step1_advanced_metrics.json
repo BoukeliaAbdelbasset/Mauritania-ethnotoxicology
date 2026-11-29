@@ -1,0 +1,126 @@
+{
+  "localities_total": 15,
+  "localities_gps_verified": 11,
+  "herders_gps_verified": 89,
+  "herders_unindexed": 17,
+  "rarefaction": [
+    {
+      "Stratum": "All Regions (Pooled)",
+      "n_herders": 106,
+      "total_citations": 364,
+      "S_obs": 41,
+      "Q1_uniques": 19,
+      "Q2_duplicates": 6,
+      "Chao2": 70.8,
+      "Chao2_SE": 19.18,
+      "Chao2_95_Lo": 50.4,
+      "Chao2_95_Hi": 135.49,
+      "Completeness_Chao2_pct": 57.91,
+      "Jack1": 59.82,
+      "Jack2": 72.63,
+      "Sample_Coverage_ChaoJost_pct": 94.81
+    },
+    {
+      "Stratum": "Tagant",
+      "n_herders": 57,
+      "total_citations": 204,
+      "S_obs": 25,
+      "Q1_uniques": 11,
+      "Q2_duplicates": 1,
+      "Chao2": 84.44,
+      "Chao2_SE": 70.45,
+      "Chao2_95_Lo": 34.48,
+      "Chao2_95_Hi": 397.76,
+      "Completeness_Chao2_pct": 29.61,
+      "Jack1": 35.81,
+      "Jack2": 45.47,
+      "Sample_Coverage_ChaoJost_pct": 94.63
+    },
+    {
+      "Stratum": "Brakna",
+      "n_herders": 36,
+      "total_citations": 108,
+      "S_obs": 21,
+      "Q1_uniques": 13,
+      "Q2_duplicates": 2,
+      "Chao2": 62.08,
+      "Chao2_SE": 37.98,
+      "Chao2_95_Lo": 29.8,
+      "Chao2_95_Hi": 212.75,
+      "Completeness_Chao2_pct": 33.83,
+      "Jack1": 33.64,
+      "Jack2": 44.08,
+      "Sample_Coverage_ChaoJost_pct": 88.07
+    },
+    {
+      "Stratum": "Trarza",
+      "n_herders": 13,
+      "total_citations": 52,
+      "S_obs": 14,
+      "Q1_uniques": 6,
+      "Q2_duplicates": 2,
+      "Chao2": 22.31,
+      "Chao2_SE": 9.77,
+      "Chao2_95_Lo": 15.34,
+      "Chao2_95_Hi": 65.63,
+      "Completeness_Chao2_pct": 62.76,
+      "Jack1": 19.54,
+      "Jack2": 23.06,
+      "Sample_Coverage_ChaoJost_pct": 89.07
+    }
+  ],
+  "permanova_jaccard": {
+    "pseudo_F": 8.8545,
+    "R2": 0.1467,
+    "p_perm": 0.0002,
+    "n_perm": 5000
+  },
+  "permanova_sorensen": {
+    "pseudo_F": 12.1494,
+    "R2": 0.1909,
+    "p_perm": 0.0002,
+    "n_perm": 5000
+  },
+  "permdisp": {
+    "F": 13.0381,
+    "p": 0.0
+  },
+  "pcoa_var_exp_top3": [
+    25.73,
+    15.37,
+    12.44
+  ],
+  "indval_fdr_sig": [
+    {
+      "Species": "Ricinus communis",
+      "Associated_Region": "Tagant",
+      "IndVal": 0.5263,
+      "BH_FDR_q": 0.0041
+    },
+    {
+      "Species": "Leptadenia pyrotechnica",
+      "Associated_Region": "Trarza",
+      "IndVal": 0.4881,
+      "BH_FDR_q": 0.0041
+    },
+    {
+      "Species": "Jatropha chevalieri",
+      "Associated_Region": "Tagant",
+      "IndVal": 0.4035,
+      "BH_FDR_q": 0.0123
+    },
+    {
+      "Species": "Heliotropium bacciferum",
+      "Associated_Region": "Trarza",
+      "IndVal": 0.3678,
+      "BH_FDR_q": 0.0082
+    },
+    {
+      "Species": "Crotalaria podocarpa",
+      "Associated_Region": "Tagant",
+      "IndVal": 0.3218,
+      "BH_FDR_q": 0.041
+    }
+  ],
+  "poisson_glm_pearson_disp": 0.462
+}

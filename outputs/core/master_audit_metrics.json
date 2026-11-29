@@ -1,0 +1,242 @@
+{
+  "python_seed": 42,
+  "survey": {
+    "n_informants": 106,
+    "men_n": 85,
+    "women_n": 21,
+    "tagant_n": 57,
+    "brakna_n": 36,
+    "trarza_n": 13,
+    "age_min": 15,
+    "age_max": 75,
+    "age_mean": 55.29,
+    "age_sd": 11.71,
+    "minor_count_lt18": 1,
+    "age_vs_species_pearson_r": 0.2074,
+    "age_vs_species_pearson_p": 0.0329,
+    "age_vs_species_spearman_rho": 0.2091,
+    "age_vs_species_spearman_p": 0.0315,
+    "n_species": 41,
+    "n_families_apgiv": 21,
+    "n_families_trad": 22,
+    "n_citations": 364,
+    "mean_sp_per_herder": 3.43,
+    "sd_sp_per_herder": 1.52,
+    "fabaceae_fiv_pct": 100.0
+  },
+  "hosts_biological": {
+    "total_records": 1118,
+    "true_ruminants_n": 869,
+    "true_ruminants_pct": 77.73,
+    "camelids_n": 239,
+    "camelids_pct": 21.38,
+    "foregut_combined_n": 1108,
+    "foregut_combined_pct": 99.11,
+    "other_hosts_n": 10,
+    "other_hosts_pct": 0.89,
+    "by_host": {
+      "Goat": 316,
+      "Sheep": 310,
+      "Cattle": 243,
+      "Camel": 239,
+      "Donkey": 5,
+      "Dog": 3,
+      "Hyena": 2
+    }
+  },
+  "bayesian_audit": {
+    "pymc_executed_in_sandbox": false,
+    "m1_max_rhat": 1.0064,
+    "m1_min_ess_c": 676.2,
+    "m1_min_ess_t": 2759.5,
+    "m1_mean_alignment_c": 0.712,
+    "m1_gibbs_vs_marginal_mh_r_theta": 0.999972,
+    "m1_gibbs_vs_marginal_mh_maxdiff_theta": 0.00372,
+    "m1_vs_raw_fc_spearman": 0.9472,
+    "m1_vs_m2_uniform_spearman": 0.9909,
+    "m1_vs_m3_untrunc_spearman": 0.9831,
+    "m1_vs_m4_rasch_spearman": 0.8963,
+    "m1_vs_m5_ginf_spearman": 0.9254,
+    "m4_max_rhat": 1.0363,
+    "m4_min_ess_b": 96.7,
+    "m1_c_vs_indigofera_r": 0.5682,
+    "m1_c_vs_listlen_r": 0.2614,
+    "em_map_iterations": 80,
+    "em_map_monotone_nondecreasing": true,
+    "em_map_r_vs_gibbs": 0.99951,
+    "ppc": {
+      "observed": {
+        "total": 364,
+        "listlen_sd": 1.525,
+        "listlen_max": 10
+      },
+      "M1_CCT": {
+        "total_mean": 423.19,
+        "total_95_lo": 379,
+        "total_95_hi": 464,
+        "total_ppp": 0.998,
+        "listlen_sd_mean": 1.705,
+        "listlen_sd_ppp": 0.928,
+        "listlen_max_mean": 8.77,
+        "listlen_max_ppp": 0.214
+      },
+      "M4_Rasch": {
+        "total_mean": 374.9,
+        "total_95_lo": 336,
+        "total_95_hi": 416,
+        "total_ppp": 0.696,
+        "listlen_sd_mean": 2.175,
+        "listlen_sd_ppp": 1.0,
+        "listlen_max_mean": 10.83,
+        "listlen_max_ppp": 0.774
+      }
+    }
+  },
+  "symptom_info_audit": {
+    "total_sign_records": 380,
+    "included_records_ge4": 357,
+    "excluded_records_lt4": 23,
+    "excluded_unique_signs": 17,
+    "nmi_geometric_all380": 0.3282,
+    "nmi_arithmetic_all380": 0.2899,
+    "nmi_geometric_specified341": 0.3027,
+    "nmi_arithmetic_specified341": 0.2518
+  },
+  "tripartite_fdr_significant_primary364": [
+    "Flower \u2192 Foregut-fermenting \u2192 Digestive",
+    "Whole plant \u2192 Foregut-fermenting \u2192 Digestive",
+    "Whole plant \u2192 Foregut-fermenting \u2192 Neurological"
+  ],
+  "tripartite_fdr_significant_expanded393": [
+    "Flower \u2192 Foregut-fermenting \u2192 Digestive",
+    "Whole plant \u2192 Foregut-fermenting \u2192 Digestive",
+    "Whole plant \u2192 Foregut-fermenting \u2192 Neurological"
+  ],
+  "tripartite_fdr_significant_bio3class607": [
+    "Flower \u2192 True ruminant \u2192 Digestive",
+    "Flower \u2192 Camelid \u2192 Digestive",
+    "Whole plant \u2192 True ruminant \u2192 Digestive",
+    "Whole plant \u2192 Camelid \u2192 Digestive",
+    "Whole plant \u2192 True ruminant \u2192 Neurological",
+    "Leaf \u2192 Camelid \u2192 Digestive",
+    "Leaf \u2192 True ruminant \u2192 Unspecified",
+    "Whole plant \u2192 True ruminant \u2192 General",
+    "Leaf \u2192 Camelid \u2192 Unspecified",
+    "Whole plant \u2192 Camelid \u2192 Reproductive"
+  ],
+  "nestedness": {
+    "n_species": 41,
+    "n_hosts": 7,
+    "n_links": 131,
+    "row_pairs_total": 820,
+    "row_pairs_tied": 223,
+    "col_pairs_total": 21,
+    "col_pairs_tied": 1,
+    "nontied_nodf": {
+      "observed": 83.47,
+      "null_mean": 69.59,
+      "null_sd": 4.1,
+      "null_95_lo": 61.4,
+      "null_95_hi": 77.39,
+      "z_score": 3.39,
+      "p_emp_one_sided": 0.001
+    },
+    "strict_almeida_neto_nodf": {
+      "observed": 61.24,
+      "null_mean": 53.49,
+      "null_sd": 4.51,
+      "null_95_lo": 44.59,
+      "null_95_hi": 61.86,
+      "z_score": 1.72,
+      "p_emp_one_sided": 0.038
+    }
+  },
+  "risk_collapse": {
+    "auc_targeted": 0.3942,
+    "auc_rand_mean": 0.5003,
+    "auc_rand_sd": 0.0176,
+    "auc_rand_95_lo": 0.4657,
+    "auc_rand_95_hi": 0.5344,
+    "auc_diff": -0.1061,
+    "p_emp_one_sided": 0.0005,
+    "theoretical_expected_random_auc": 0.5,
+    "n_perm": 2000
+  },
+  "vrpi_sensitivity": {
+    "VRPI_5tier": {
+      "spearman_rho_vs_5tier": 1.0,
+      "top5": [
+        "Indigofera senegalensis",
+        "Ricinus communis",
+        "Prosopis juliflora",
+        "Aristida funiculata",
+        "Crotalaria podocarpa"
+      ]
+    },
+    "VRPI_strict": {
+      "spearman_rho_vs_5tier": 0.9876,
+      "top5": [
+        "Indigofera senegalensis",
+        "Ricinus communis",
+        "Prosopis juliflora",
+        "Tribulus terrestris",
+        "Aristida funiculata"
+      ]
+    },
+    "VRPI_legacy": {
+      "spearman_rho_vs_5tier": 0.9944,
+      "top5": [
+        "Indigofera senegalensis",
+        "Ricinus communis",
+        "Prosopis juliflora",
+        "Aristida funiculata",
+        "Crotalaria podocarpa"
+      ]
+    },
+    "VRPI_equal": {
+      "spearman_rho_vs_5tier": 0.9718,
+      "top5": [
+        "Ricinus communis",
+        "Indigofera senegalensis",
+        "Prosopis juliflora",
+        "Tribulus terrestris",
+        "Aristida funiculata"
+      ]
+    },
+    "VRPI_evidence_heavy": {
+      "spearman_rho_vs_5tier": 0.8792,
+      "top5": [
+        "Ricinus communis",
+        "Prosopis juliflora",
+        "Indigofera senegalensis",
+        "Tribulus terrestris",
+        "Calotropis procera"
+      ]
+    },
+    "VRPI_survey_only": {
+      "spearman_rho_vs_5tier": 0.9605,
+      "top5": [
+        "Indigofera senegalensis",
+        "Ricinus communis",
+        "Aristida funiculata",
+        "Prosopis juliflora",
+        "Crotalaria podocarpa"
+      ]
+    }
+  },
+  "figure_manifest": {
+    "Fig1": "generate_all_figures -> Fig1_Sociodemographic_Profile.{png,pdf,svg}",
+    "Fig2": "generate_all_figures -> Fig2_Family_Importance_Value.{png,pdf,svg}",
+    "Fig3": "generate_all_figures -> Fig3_Cultural_Salience_Comparison.{png,pdf,svg}",
+    "Fig4": "generate_all_figures -> Fig4_Respondent_Consensus_Alignment.{png,pdf,svg}",
+    "Fig5": "generate_all_figures -> Fig5_Symptom_Reporting_Concentration.{png,pdf,svg}",
+    "Fig6": "generate_all_figures -> Fig6_Exposure_Network.{png,pdf,svg}",
+    "Fig7": "generate_all_figures -> Fig7_Toxidrome_ICF.{png,pdf,svg}",
+    "Fig8": "generate_all_figures -> Fig8_Tripartite_Motifs_FDR.{png,pdf,svg}",
+    "Fig9": "generate_all_figures -> Fig9_Nestedness_Matrix.{png,pdf,svg}",
+    "Fig10": "generate_all_figures -> Fig10_Risk_Collapse_Empirical.{png,pdf,svg}",
+    "Fig11": "generate_all_figures -> Fig11_VRPI_Redesigned.{png,pdf,svg}",
+    "Fig12": "generate_all_figures -> Fig12_VRPI_Top5_Profiles.{png,pdf,svg}",
+    "FigS1": "generate_all_figures -> FigS1_Bayesian_Diagnostics_PPC.{png,pdf,svg}"
+  }
+}

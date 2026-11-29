@@ -1,0 +1,26 @@
+Variable,Category,Label,Count,Dim1,Dim2,Dim3,Ctr_Dim1_pct,Ctr_Dim2_pct,Cos2_Dim12
+Region,Brakna,Region: Brakna,111,0.2191,0.1827,0.2856,0.49,0.43,0.034
+Region,Tagant,Region: Tagant,211,-0.2485,0.0761,0.0368,1.2,0.14,0.085
+Region,Trarza,Region: Trarza,57,0.4931,-0.6374,-0.6922,1.28,2.67,0.115
+Season,Every season,Season: Every season,123,0.8943,-0.6456,0.4239,9.06,5.92,0.585
+Season,Fall,Season: Fall,248,-0.4301,0.3134,-0.2302,4.23,2.81,0.536
+Season,Winter,Season: Winter,8,-0.417,0.2098,0.6194,0.13,0.04,0.005
+Organ,Flower,Organ: Flower,127,-0.8117,0.675,-0.204,7.71,6.68,0.562
+Organ,Leaf,Organ: Leaf,80,-0.0462,-0.8776,0.3907,0.02,7.11,0.207
+Organ,Other organ,Organ: Other organ,3,0.2758,-2.0978,2.4541,0.02,1.52,0.036
+Organ,Whole plant,Organ: Whole plant,169,0.627,-0.0545,-0.0752,6.12,0.06,0.319
+Route,Dermal,Route: Dermal,21,2.8869,1.7484,0.7276,16.12,7.41,0.668
+Route,Oral,Route: Oral,358,-0.1693,-0.1026,-0.0427,0.95,0.43,0.668
+Onset,Few hours,Onset: Few hours,142,0.0587,-0.7151,0.5476,0.05,8.38,0.308
+Onset,Few minutes,Onset: Few minutes,207,-0.2083,0.6045,0.0016,0.83,8.73,0.492
+Onset,≥1 day,Onset: ≥1 day,30,1.1592,-0.7863,-2.6031,3.71,2.14,0.169
+Dose,High dose,Dose: High dose,128,0.1937,-0.9341,0.0805,0.44,12.89,0.464
+Dose,Low dose,Dose: Low dose,251,-0.0988,0.4764,-0.0411,0.23,6.57,0.464
+Toxidrome,Digestive,Toxidrome: Digestive,268,-0.452,0.0745,0.0285,5.04,0.17,0.507
+Toxidrome,General,Toxidrome: General,15,0.5861,-1.222,-3.1922,0.47,2.59,0.076
+Toxidrome,Hepato-renal,Toxidrome: Hepato-renal,7,0.5342,-1.278,0.2878,0.18,1.32,0.036
+Toxidrome,Neurological,Toxidrome: Neurological,44,2.0059,1.3252,0.3223,16.3,8.92,0.759
+Toxidrome,Reproductive,Toxidrome: Reproductive,5,2.7679,-1.4825,-3.1767,3.53,1.27,0.132
+Toxidrome,Unspecified,Toxidrome: Unspecified,40,0.1628,-1.0899,0.9983,0.1,5.48,0.143
+Outcome,Fatal,Outcome: Fatal,337,-0.2791,-0.1341,-0.0088,2.42,0.7,0.769
+Outcome,Non-fatal,Outcome: Non-fatal,42,2.2394,1.0757,0.0703,19.4,5.61,0.769

@@ -1,0 +1,16 @@
+Region,Locality_Raw,Official_Mauritanian_Name,GPS_Verified,Coordinate_Precision,Latitude,Longitude,Gazetteer_Source,Herders_n,Citations_n,Species_Richness,Mean_Sp_Per_Herder,Indigofera_Citations,Indigofera_Prevalence_pct,Top_Cited_Species
+Brakna,Chegar,"Chogâr (Aleg, Brakna)",True,Exact_Gazetteer_GPS,17.3265,-13.6697,"GeoNames 2598198 — Chogâr (17°19'35""N, 13°40'11""W)",13,32,7,2.46,13,100.0,Indigofera senegalensis
+Brakna,Dewha,"Dewha (Aleg, Brakna)",False,Approx_Commune_Centroid,17.0531,-13.9131,"Aleg Moughataa centroid (17°03'11""N, 13°54'47""W); rural Brakna village distinct from Doha, Qatar (exact GPS pending)",6,16,4,2.67,6,100.0,Indigofera senegalensis
+Brakna,Jadda,"Jedda (Aghchorguitt, Aleg)",False,Approx_Commune_Centroid,16.4167,-14.0672,"Aghchorguitt Commune centroid (16°25'00""N, 14°04'02""W); verified Brakna village distinct from Jeddah/Assaba (exact GPS pending)",5,21,15,4.2,4,80.0,Indigofera senegalensis
+Brakna,Bouhdida,"Bouhdida (Aleg, Brakna)",True,Exact_Gazetteer_GPS,16.9281,-13.9992,"GeoNames 12718652 — Bouhdida (16°55'41""N, 13°59'57""W)",4,12,6,3.0,4,100.0,Indigofera senegalensis
+Brakna,Dar naim,"Dar Naïm (Aleg, Brakna)",False,Approx_Commune_Centroid,17.0531,-13.9131,"Aleg Commune centroid (17°03'11""N, 13°54'47""W); verified Brakna village distinct from Dar Naïm, Nouakchott (exact GPS pending)",4,12,6,3.0,4,100.0,Indigofera senegalensis
+Brakna,Aghchorguit,"Aghchorguitt (Aleg, Brakna)",True,Exact_Gazetteer_GPS,16.4167,-14.0672,"GeoNames 9227167 — Aghchorguitt (16°25'00""N, 14°04'02""W)",2,8,6,4.0,2,100.0,Indigofera senegalensis
+Brakna,Baghdad,"Baghdad (Aghchorguitt, Aleg)",False,Approx_Commune_Centroid,16.4167,-14.0672,"Aghchorguitt Commune centroid (16°25'00""N, 14°04'02""W); verified Brakna village ~10 km from Aleg distinct from Baghdad, Iraq/Tagant (exact GPS pending)",2,7,5,3.5,2,100.0,Indigofera senegalensis
+Tagant,Tidjikdja,Tidjikja (Tagant),True,Exact_Gazetteer_GPS,18.5545,-11.432,"GeoNames/Wikipedia — Tidjikja (18°33'16""N, 11°25'55""W)",13,53,15,4.08,8,61.5,Crotalaria podocarpa
+Tagant,Nimlan,Nimlane (Tagant),True,Exact_Gazetteer_GPS,18.3981,-11.5967,"GeoNames 9229422 — Nimlane (18°23'53""N, 11°35'48""W)",11,53,12,4.82,7,63.6,Jatropha chevalieri
+Tagant,Rachid,Rachid (Tagant),True,Exact_Gazetteer_GPS,18.7878,-11.6878,"GeoNames 2377041 — Rachid (18°47'16""N, 11°41'16""W)",11,32,12,2.91,6,54.5,Ricinus communis
+Tagant,Nbeik,Nbeïka (Tagant),True,Exact_Gazetteer_GPS,17.9811,-12.2542,"GeoNames 2598196 — Nbeïka (17°58'51""N, 12°15'15""W)",10,26,5,2.6,10,100.0,Indigofera senegalensis
+Tagant,Lehweitat,El Houeïtat (Tagant),True,Exact_Gazetteer_GPS,18.6,-11.6033,"GeoNames/Getamap — El Houeïtat (18°36'00""N, 11°36'12""W)",5,14,6,2.8,5,100.0,Indigofera senegalensis
+Tagant,Etvatar,"Letfatar (Moudjéria, Tagant)",True,Exact_Gazetteer_GPS,17.76,-12.51,"GeoNames 2598195 / Mapcarta / Ventusky — Letfatar (17°45'36""N, 12°30'36""W)",4,12,5,3.0,4,100.0,Indigofera senegalensis
+Tagant,Elmijriya,Moudjéria (Tagant),True,Exact_Gazetteer_GPS,17.8788,-12.3321,"GeoNames 9212633 — Moudjéria (17°52'44""N, 12°19'56""W)",3,14,9,4.67,3,100.0,Indigofera senegalensis
+Trarza,Boutilimit,Boutilimit (Trarza),True,Exact_Gazetteer_GPS,17.5489,-14.6967,"GeoNames — Boutilimit (17°32'56""N, 14°41'48""W)",13,52,14,4.0,11,84.6,Indigofera senegalensis

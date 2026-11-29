@@ -1,0 +1,9 @@
+Term,Beta,Robust_SE,IRR,IRR_95_Lo,IRR_95_Hi,p_value_HC3
+Intercept,1.5525,0.0682,4.723,4.132,5.4,0.0
+"C(Gender_std, Treatment('Man'))[T.Woman]",-0.3108,0.0986,0.733,0.604,0.889,0.0016
+"C(Region_std, Treatment('Tagant'))[T.Brakna]",-0.3291,0.089,0.72,0.604,0.857,0.0002
+"C(Region_std, Treatment('Tagant'))[T.Trarza]",-0.1321,0.0747,0.876,0.757,1.014,0.0768
+"C(Edu_grp, Treatment('Koranic'))[T.Formal]",-0.3834,0.0935,0.682,0.567,0.819,0.0
+"C(Edu_grp, Treatment('Koranic'))[T.Illiterate]",-0.505,0.1363,0.604,0.462,0.788,0.0002
+"C(Ethnic_grp, Treatment('Maure_blanc'))[T.Maure_noir_or_Peulh]",-0.0025,0.0665,0.998,0.876,1.136,0.9706
+Age_10yr,0.0356,0.0324,1.036,0.973,1.104,0.2718

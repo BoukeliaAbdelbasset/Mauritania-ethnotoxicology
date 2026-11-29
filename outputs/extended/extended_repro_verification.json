@@ -1,0 +1,169 @@
+{
+  "seed": 42,
+  "rarefaction": [
+    {
+      "Stratum": "All Regions (Pooled)",
+      "n_herders": 106,
+      "total_citations": 364,
+      "S_obs": 41,
+      "Q1_uniques": 19,
+      "Q2_duplicates": 6,
+      "Chao2": 70.8,
+      "Jack1": 59.82,
+      "Sample_Coverage_ChaoJost_pct": 94.81
+    },
+    {
+      "Stratum": "Tagant",
+      "n_herders": 57,
+      "total_citations": 204,
+      "S_obs": 25,
+      "Q1_uniques": 11,
+      "Q2_duplicates": 1,
+      "Chao2": 84.44,
+      "Jack1": 35.81,
+      "Sample_Coverage_ChaoJost_pct": 94.63
+    },
+    {
+      "Stratum": "Brakna",
+      "n_herders": 36,
+      "total_citations": 108,
+      "S_obs": 21,
+      "Q1_uniques": 13,
+      "Q2_duplicates": 2,
+      "Chao2": 62.08,
+      "Jack1": 33.64,
+      "Sample_Coverage_ChaoJost_pct": 88.07
+    },
+    {
+      "Stratum": "Trarza",
+      "n_herders": 13,
+      "total_citations": 52,
+      "S_obs": 14,
+      "Q1_uniques": 6,
+      "Q2_duplicates": 2,
+      "Chao2": 22.31,
+      "Jack1": 19.54,
+      "Sample_Coverage_ChaoJost_pct": 89.07
+    }
+  ],
+  "baselga_beta": {
+    "Tagant_vs_Brakna": {
+      "Shared_a": 8,
+      "Only_R1_b": 17,
+      "Only_R2_c": 13,
+      "BetaSOR": 0.6522,
+      "BetaSIM": 0.619,
+      "BetaSNE": 0.0331,
+      "Turnover_Share_pct": 94.92
+    },
+    "Brakna_vs_Trarza": {
+      "Shared_a": 8,
+      "Only_R1_b": 13,
+      "Only_R2_c": 6,
+      "BetaSOR": 0.5429,
+      "BetaSIM": 0.4286,
+      "BetaSNE": 0.1143,
+      "Turnover_Share_pct": 78.95
+    },
+    "Tagant_vs_Trarza": {
+      "Shared_a": 8,
+      "Only_R1_b": 17,
+      "Only_R2_c": 6,
+      "BetaSOR": 0.5897,
+      "BetaSIM": 0.4286,
+      "BetaSNE": 0.1612,
+      "Turnover_Share_pct": 72.67
+    }
+  },
+  "permanova_sorensen_1000": {
+    "pseudo_F": 12.1494,
+    "R2": 0.1909,
+    "p_perm": 0.001,
+    "n_perm": 1000
+  },
+  "poisson_glm_hc3": {
+    "AIC": 383.26,
+    "pearson_chi2_df": 0.4619,
+    "terms": {
+      "Intercept": {
+        "IRR": 3.88,
+        "CI_lo": 2.5335,
+        "CI_hi": 5.942,
+        "p_HC3": 0.0
+      },
+      "Age_10yr": {
+        "IRR": 1.0362,
+        "CI_lo": 0.9671,
+        "CI_hi": 1.1103,
+        "p_HC3": 0.3126
+      },
+      "Gender_Woman": {
+        "IRR": 0.7329,
+        "CI_lo": 0.5927,
+        "CI_hi": 0.9062,
+        "p_HC3": 0.0041
+      },
+      "Edu_Formal": {
+        "IRR": 0.6815,
+        "CI_lo": 0.5595,
+        "CI_hi": 0.8301,
+        "p_HC3": 0.0001
+      },
+      "Edu_Illiterate": {
+        "IRR": 0.6035,
+        "CI_lo": 0.4477,
+        "CI_hi": 0.8135,
+        "p_HC3": 0.0009
+      },
+      "Region_Brakna": {
+        "IRR": 0.7196,
+        "CI_lo": 0.598,
+        "CI_hi": 0.866,
+        "p_HC3": 0.0005
+      },
+      "Region_Trarza": {
+        "IRR": 0.8762,
+        "CI_lo": 0.747,
+        "CI_hi": 1.0278,
+        "p_HC3": 0.1046
+      },
+      "Ethnic_MaureNoir_Peulh": {
+        "IRR": 0.9976,
+        "CI_lo": 0.8654,
+        "CI_hi": 1.1499,
+        "p_HC3": 0.973
+      }
+    }
+  },
+  "bipartite_H2_prime": {
+    "Plant_x_Host": 0.0841,
+    "Plant_x_Toxidrome": 0.5454,
+    "Plant_x_Organ": 0.662
+  },
+  "surveillance_quadrants": {
+    "Q1: Immediate Veterinary Action": {
+      "species_n": 3,
+      "citations_n": 99,
+      "citations_pct": 27.2,
+      "mean_vrpi": 0.693
+    },
+    "Q2: Urgent Phytochemical & Field Research": {
+      "species_n": 8,
+      "citations_n": 209,
+      "citations_pct": 57.42,
+      "mean_vrpi": 0.611
+    },
+    "Q3: Low-Frequency Watchlist": {
+      "species_n": 24,
+      "citations_n": 41,
+      "citations_pct": 11.26,
+      "mean_vrpi": 0.428
+    },
+    "Q4: Known Hazards Rarely Cited Locally": {
+      "species_n": 6,
+      "citations_n": 15,
+      "citations_pct": 4.12,
+      "mean_vrpi": 0.58
+    }
+  }
+}

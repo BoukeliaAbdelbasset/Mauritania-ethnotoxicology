@@ -1,0 +1,43 @@
+{
+  "mca": {
+    "n_complete_records": 379,
+    "Q_active_vars": 8,
+    "J_active_categories": 25,
+    "dim1_raw_pct": 16.85,
+    "dim2_raw_pct": 13.45,
+    "dim1_greenacre_pct": 48.62,
+    "dim2_greenacre_pct": 23.11,
+    "dim12_greenacre_cum_pct": 71.73,
+    "dim12_benzecri_cum_pct": 91.04
+  },
+  "surveillance_quadrants": [
+    {
+      "Surveillance_Quadrant": "Q1: Immediate Veterinary Action (High Salience + Confirmed)",
+      "Species_n": 3,
+      "Citations_n": 99,
+      "Citations_pct": 27.2,
+      "Mean_VRPI": 0.693
+    },
+    {
+      "Surveillance_Quadrant": "Q2: Urgent Phytochemical & Field Research (High Salience + Unconfirmed)",
+      "Species_n": 8,
+      "Citations_n": 209,
+      "Citations_pct": 57.42,
+      "Mean_VRPI": 0.611
+    },
+    {
+      "Surveillance_Quadrant": "Q3: Low-Frequency Watchlist (Low Salience + Unconfirmed)",
+      "Species_n": 24,
+      "Citations_n": 41,
+      "Citations_pct": 11.26,
+      "Mean_VRPI": 0.428
+    },
+    {
+      "Surveillance_Quadrant": "Q4: Known Hazards Rarely Cited Locally (Low Salience + Confirmed)",
+      "Species_n": 6,
+      "Citations_n": 15,
+      "Citations_pct": 4.12,
+      "Mean_VRPI": 0.58
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+Clinical_Sign,Toxidrome,Reports_n,Cited_Taxa_Ks,Entropy_bits,Within_Sign_Concentration_Csign,Flora_Wide_Exclusivity_Sflora
+Loss of appetite,Digestive,3,1,0.0,1.0,1.0
+Rheumatism,General,3,3,1.585,0.0,0.7042
+Hypersalivation,Digestive,2,2,1.0,0.0,0.8133
+Yellowing,Hepato-renal,2,2,1.0,0.0,0.8133
+Abortion,Reproductive,1,1,0.0,1.0,1.0
+Bloody diarrhea,Digestive,1,1,0.0,1.0,1.0
+Diziness,Neurological,1,1,0.0,1.0,1.0
+Fainting,Neurological,1,1,0.0,1.0,1.0
+Fever,General,1,1,0.0,1.0,1.0
+Paralysis,Neurological,1,1,0.0,1.0,1.0
+Swelling of the liver,Hepato-renal,1,1,0.0,1.0,1.0
+Swelling of the spleen,Hepato-renal,1,1,0.0,1.0,1.0
+Tremor,Neurological,1,1,0.0,1.0,1.0
+Urinary retention,Hepato-renal,1,1,0.0,1.0,1.0
+Weakness,General,1,1,0.0,1.0,1.0
+Yellow of the spleen,Hepato-renal,1,1,0.0,1.0,1.0
+Yellowing eyes,Hepato-renal,1,1,0.0,1.0,1.0

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or dataset, please cite the accompanying Toxicon manuscript."
+title: "Ethnoveterinary reports of plants perceived as harmful to livestock in Mauritania: A community-based survey and evidence-informed prioritization"
+type: software
+authors:
+  - family-names: "Cheikh Ahmed"
+    given-names: "Mariem"
+  - family-names: "Khattabi"
+    given-names: "Latifa"
+  - family-names: "Boukelia"
+    given-names: "Abdelbasset"
+  - family-names: "Diouf"
+    given-names: "Ndongo"
+  - family-names: "Babe"
+    given-names: "Mohamed Lemine"
+  - family-names: "El Ghassem"
+    given-names: "Abdellahi"
+  - family-names: "Ba"
+    given-names: "Aliou"
+  - family-names: "Soule"
+    given-names: "Ahmedou"
+  - family-names: "Salihi"
+    given-names: "Ahmedou M. Vadel"
+repository-code: "https://github.com/BoukeliaAbdelbasset/Mauritania-ethnotoxicology"
+license: MIT
+version: "2.1.0"
+date-released: "2026-11-29"

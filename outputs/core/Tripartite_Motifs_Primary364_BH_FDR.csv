@@ -1,0 +1,18 @@
+Organ,Host_Group,Toxidrome,Motif,Observed,Null_Mean,Null_SD,Null_95_Lo,Null_95_Hi,Enrichment_Ratio,Z_score,P_emp_two_sided,Zero_Var_Null,BH_FDR_q_all,BH_FDR_q_ge5
+Flower,Foregut-fermenting,Digestive,Flower → Foregut-fermenting → Digestive,123,91.26,4.04,83.0,99.0,1.35,7.86,0.0004,False,0.00136,0.0012
+Whole plant,Foregut-fermenting,Digestive,Whole plant → Foregut-fermenting → Digestive,83,114.4,4.22,106.0,123.0,0.73,-7.44,0.0004,False,0.00136,0.0012
+Leaf,Foregut-fermenting,Digestive,Leaf → Foregut-fermenting → Digestive,57,55.72,3.48,49.0,62.0,1.02,0.37,0.81864,False,0.99214,0.81864
+Whole plant,Foregut-fermenting,Neurological,Whole plant → Foregut-fermenting → Neurological,34,15.15,2.76,10.0,20.0,2.24,6.84,0.0004,False,0.00136,0.0012
+Whole plant,Foregut-fermenting,Unspecified,Whole plant → Foregut-fermenting → Unspecified,21,16.79,2.96,11.0,23.0,1.25,1.42,0.21436,False,0.34117,0.27561
+Leaf,Foregut-fermenting,Unspecified,Leaf → Foregut-fermenting → Unspecified,14,8.24,2.43,4.0,13.0,1.7,2.37,0.03839,False,0.08158,0.0691
+Whole plant,Foregut-fermenting,General,Whole plant → Foregut-fermenting → General,10,6.45,1.88,3.0,10.0,1.55,1.89,0.10038,False,0.18961,0.15057
+Whole plant,Foregut-fermenting,Reproductive,Whole plant → Foregut-fermenting → Reproductive,5,2.17,1.09,0.0,4.0,2.3,2.59,0.024,False,0.05829,0.054
+Leaf,Foregut-fermenting,General,Leaf → Foregut-fermenting → General,5,3.18,1.54,1.0,6.0,1.57,1.18,0.38672,False,0.54785,0.43506
+Whole plant,Foregut-fermenting,Hepato-renal,Whole plant → Foregut-fermenting → Hepato-renal,3,2.15,1.11,0.0,4.0,1.39,0.77,0.74145,False,0.96959,
+Whole plant,Other host,Unspecified,Whole plant → Other host → Unspecified,2,0.1,0.31,0.0,1.0,20.24,6.22,0.0048,False,0.0136,
+Stem,Foregut-fermenting,Digestive,Stem → Foregut-fermenting → Digestive,2,1.46,0.63,0.0,2.0,1.37,0.87,1.0,False,1.0,
+Fruit,Foregut-fermenting,Unspecified,Fruit → Foregut-fermenting → Unspecified,1,0.11,0.31,0.0,1.0,9.07,2.84,0.22076,False,0.34117,
+Leaf,Foregut-fermenting,Hepato-renal,Leaf → Foregut-fermenting → Hepato-renal,1,1.07,0.91,0.0,3.0,0.94,-0.07,1.0,False,1.0,
+Flower,Foregut-fermenting,Hepato-renal,Flower → Foregut-fermenting → Hepato-renal,1,1.71,1.06,0.0,4.0,0.58,-0.67,0.87542,False,0.99214,
+Flower,Foregut-fermenting,Neurological,Flower → Foregut-fermenting → Neurological,1,12.03,2.64,7.0,17.0,0.08,-4.17,0.0004,False,0.00136,
+Flower,Foregut-fermenting,Unspecified,Flower → Foregut-fermenting → Unspecified,1,13.43,2.79,8.0,19.0,0.07,-4.46,0.0004,False,0.00136,

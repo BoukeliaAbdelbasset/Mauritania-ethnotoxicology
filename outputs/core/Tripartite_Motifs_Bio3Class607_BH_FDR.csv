@@ -1,0 +1,35 @@
+Organ,Host_Group,Toxidrome,Motif,Observed,Null_Mean,Null_SD,Null_95_Lo,Null_95_Hi,Enrichment_Ratio,Z_score,P_emp_two_sided,Zero_Var_Null,BH_FDR_q_all,BH_FDR_q_ge5
+Flower,True ruminant,Digestive,Flower → True ruminant → Digestive,128,107.8,6.34,96.0,120.0,1.19,3.19,0.0024,False,0.0102,0.0064
+Flower,Camelid,Digestive,Flower → Camelid → Digestive,109,71.37,5.81,60.0,83.0,1.53,6.47,0.0004,False,0.0034,0.0016
+Whole plant,True ruminant,Digestive,Whole plant → True ruminant → Digestive,80,107.03,6.2,95.0,119.0,0.75,-4.36,0.0004,False,0.0034,0.0016
+Leaf,True ruminant,Digestive,Leaf → True ruminant → Digestive,55,51.95,4.88,43.0,62.0,1.06,0.62,0.59868,False,0.88501,0.68421
+Whole plant,Camelid,Digestive,Whole plant → Camelid → Digestive,50,70.78,5.78,60.0,82.0,0.71,-3.6,0.0004,False,0.0034,0.0016
+Whole plant,True ruminant,Neurological,Whole plant → True ruminant → Neurological,35,12.59,3.07,7.0,19.0,2.78,7.29,0.0004,False,0.0034,0.0016
+Leaf,Camelid,Digestive,Leaf → Camelid → Digestive,23,34.46,4.52,26.0,44.0,0.67,-2.53,0.0112,False,0.03808,0.0256
+Whole plant,True ruminant,Unspecified,Whole plant → True ruminant → Unspecified,19,14.42,3.14,9.0,21.0,1.32,1.46,0.19756,False,0.37317,0.24315
+Leaf,True ruminant,Unspecified,Leaf → True ruminant → Unspecified,14,7.02,2.42,3.0,12.0,1.99,2.88,0.0168,False,0.04987,0.0336
+Whole plant,Camelid,Neurological,Whole plant → Camelid → Neurological,14,8.21,2.63,4.0,14.0,1.7,2.2,0.05799,False,0.13144,0.08435
+Whole plant,True ruminant,General,Whole plant → True ruminant → General,11,5.85,2.08,2.0,10.0,1.88,2.48,0.02959,False,0.07186,0.04734
+Whole plant,Camelid,Unspecified,Whole plant → Camelid → Unspecified,11,9.51,2.73,5.0,15.0,1.16,0.55,0.69946,False,0.89692,0.71226
+Leaf,Camelid,Unspecified,Leaf → Camelid → Unspecified,10,4.56,1.99,1.0,9.0,2.19,2.73,0.02759,False,0.07186,0.04734
+Whole plant,Camelid,Reproductive,Whole plant → Camelid → Reproductive,5,0.94,0.88,0.0,3.0,5.33,4.63,0.0008,False,0.00389,0.00256
+Leaf,Camelid,General,Leaf → Camelid → General,5,1.89,1.31,0.0,5.0,2.64,2.37,0.07199,False,0.15298,0.09599
+Whole plant,Camelid,General,Whole plant → Camelid → General,5,3.94,1.8,1.0,8.0,1.27,0.59,0.71226,False,0.89692,0.71226
+Whole plant,Other host,Unspecified,Whole plant → Other host → Unspecified,4,0.29,0.53,0.0,2.0,13.68,6.96,0.0008,False,0.00389,
+Whole plant,True ruminant,Hepato-renal,Whole plant → True ruminant → Hepato-renal,4,2.1,1.27,0.0,5.0,1.9,1.5,0.27115,False,0.46096,
+Leaf,True ruminant,General,Leaf → True ruminant → General,3,2.86,1.58,0.0,6.0,1.05,0.09,1.0,False,1.0,
+Leaf,True ruminant,Neurological,Leaf → True ruminant → Neurological,3,6.07,2.2,2.0,11.0,0.49,-1.39,0.24355,False,0.43583,
+Stem,Camelid,Digestive,Stem → Camelid → Digestive,2,0.59,0.65,0.0,2.0,3.4,2.17,0.18116,False,0.36232,
+Leaf,Other host,Digestive,Leaf → Other host → Digestive,2,1.0,0.92,0.0,3.0,2.01,1.09,0.52629,False,0.81336,
+Whole plant,Camelid,Hepato-renal,Whole plant → Camelid → Hepato-renal,2,1.43,1.09,0.0,4.0,1.4,0.52,0.87023,False,1.0,
+Fruit,True ruminant,Digestive,Fruit → True ruminant → Digestive,2,1.76,0.99,0.0,4.0,1.13,0.24,1.0,False,1.0,
+Flower,True ruminant,Unspecified,Flower → True ruminant → Unspecified,2,14.48,3.19,8.0,21.0,0.14,-3.91,0.0008,False,0.00389,
+Fruit,True ruminant,Unspecified,Fruit → True ruminant → Unspecified,1,0.25,0.48,0.0,1.0,4.05,1.58,0.45391,False,0.7349,
+Leaf,Camelid,Hepato-renal,Leaf → Camelid → Hepato-renal,1,0.7,0.8,0.0,3.0,1.42,0.37,1.0,False,1.0,
+Leaf,True ruminant,Hepato-renal,Leaf → True ruminant → Hepato-renal,1,1.03,0.95,0.0,3.0,0.97,-0.03,1.0,False,1.0,
+Fruit,Camelid,Digestive,Fruit → Camelid → Digestive,1,1.17,0.91,0.0,3.0,0.85,-0.19,1.0,False,1.0,
+Whole plant,True ruminant,Reproductive,Whole plant → True ruminant → Reproductive,1,1.39,1.05,0.0,4.0,0.72,-0.37,1.0,False,1.0,
+Flower,Other host,Digestive,Flower → Other host → Digestive,1,2.07,1.2,0.0,5.0,0.48,-0.89,0.66107,False,0.89692,
+Flower,True ruminant,Hepato-renal,Flower → True ruminant → Hepato-renal,1,2.12,1.25,0.0,5.0,0.47,-0.9,0.65787,False,0.89692,
+Flower,True ruminant,General,Flower → True ruminant → General,1,5.96,2.11,2.0,10.0,0.17,-2.35,0.0176,False,0.04987,
+Flower,Camelid,Neurological,Flower → Camelid → Neurological,1,8.42,2.59,4.0,14.0,0.12,-2.86,0.0044,False,0.01662,

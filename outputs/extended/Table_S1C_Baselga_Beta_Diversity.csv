@@ -1,0 +1,4 @@
+Region_Pair,Shared_a,Only_R1_b,Only_R2_c,Jaccard_Similarity,Total_Sorensen_BetaSOR,Turnover_BetaSIM,Nestedness_BetaSNE,Turnover_Share_pct
+Tagant vs. Brakna,8,17,13,0.2105,0.6522,0.619,0.0331,94.9
+Tagant vs. Trarza,8,17,6,0.2581,0.5897,0.4286,0.1612,72.7
+Brakna vs. Trarza,8,13,6,0.2963,0.5429,0.4286,0.1143,78.9

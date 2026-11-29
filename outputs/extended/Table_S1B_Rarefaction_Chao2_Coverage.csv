@@ -1,0 +1,5 @@
+Stratum,n_herders,total_citations,S_obs,Q1_uniques,Q2_duplicates,Chao2,Chao2_SE,Chao2_95_Lo,Chao2_95_Hi,Completeness_Chao2_pct,Jack1,Jack2,Sample_Coverage_ChaoJost_pct
+All Regions (Pooled),106,364,41,19,6,70.8,19.18,50.4,135.49,57.91,59.82,72.63,94.81
+Tagant,57,204,25,11,1,84.44,70.45,34.48,397.76,29.61,35.81,45.47,94.63
+Brakna,36,108,21,13,2,62.08,37.98,29.8,212.75,33.83,33.64,44.08,88.07
+Trarza,13,52,14,6,2,22.31,9.77,15.34,65.63,62.76,19.54,23.06,89.07
